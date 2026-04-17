@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-foreground: #080d10;
+  --color-background: #080d10;
+
+  --color-card: #141a1f;
+
+  --color-primary: #20b2a6;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #1f2830;
+  --color-secondary-foreground: #20b2a6;
+
+  --color-muted: #252e37;
+  --color-muted-foreground: #7a8491;
+  /* --color-muted-foreground: #7ab491; */
+
+  --color-border: #242b32;
+
+  --radius: 0.75rem;
+
+  --color-highlight: #f5a623;
+  --color-surface: #1a2329;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: "Inter", sans-serif;
+  }
+
+  .font-serif {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+@layer components {
+  .glass {
+    background-color: color-mix(in srgb, var(--color-surface) 50%, transparent);
+    backdrop-filter: blur(10px);
+    border: 1px solid color-mix(in srgb, var(--color-border) 50%, transparent )
+  }
+
+  .glass-strong {
+    background-color: color-mix(in srgb, var(--color-surface) 80%, transparent);
+    backdrop-filter: blur(10px);
+    border: 1px solid color-mix(in srgb, var(--color-border) 60%, transparent )
+  }
+
+
+
+}
+
+/* تنسيق شريط التمرير للمتصفحات (Chrome, Edge, Safari) */
+
+/* 1. عرض الشريط بالكامل */
+::-webkit-scrollbar {
+  width: 10px; /* عرض الشريط */
+  background-color: #080d10; /* نفس لون خلفية موقعك */
+}
+
+/* 2. الخلفية الثابتة للشريط (Track) */
+::-webkit-scrollbar-track {
+  background: #080d10; 
+}
+
+/* 3. الجزء المتحرك (Thumb) */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #14b8a6, #2dd4bf); /* تدرج لوني يشبه اسمك */
+  border-radius: 10px; /* لجعله دائري الأطراف */
+  border: 2px solid #080d10; /* فراغ بسيط بينه وبين الحواف */
+}
+
+/* 4. تأثير عند تمرير الماوس عليه */
+::-webkit-scrollbar-thumb:hover {
+  background: #5eead4; 
+}
+
+/* للمتصفحات زي Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #14b8a6 #080d10;
+}
+
