@@ -19,9 +19,9 @@ const About = () => {
                 
                 {/* الصف الأول: الكروت الـ 4 الصغيرة */}
                 <AboutCard icon={<LuCodepen />} value={"+10"} title="Technologies" />
-                <AboutCard icon={<FaCode />} value={"+10"} title="Projects" />
-                <AboutCard icon={<BsBagCheck />} value={"+2"} title="Experiences" />
-                <AboutCard icon={<GiGraduateCap />} value={"IT"} title="Stdying at" />
+                <AboutCard icon={<FaCode />} value={"+4"} title="Projects" />
+                <AboutCard icon={<BsBagCheck />} value={"+3"} title="Certificates" />
+                <AboutCard icon={<GiGraduateCap />} value={"IT"} title="Studying at" />
 
                 {/* الصف الثاني: كارد القصة يمتد لعمودين (نفس عرض كاردين فوقه) */}
                 <div className='lg:col-span-2 w-full'>
