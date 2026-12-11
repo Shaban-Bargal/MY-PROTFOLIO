@@ -76,7 +76,7 @@ const AboutStoryCard = () => {
 
                 <div className="flex flex-col gap-5 text-gray-400 text-[15px] leading-relaxed font-medium transition-colors duration-500 group-hover:text-gray-300">
                     <p>
-                        I'm <span className="text-white font-bold">Shaban</span>, a dedicated <span className="text-[#14b8a6]">MERN Stack Developer</span> focused on building dynamic and highly interactive web applications.
+                        I'm <span className="text-white font-bold">Shaban</span>, a dedicated <span className="text-[#14b8a6]">Full Stack Developer</span> focused on building dynamic and highly interactive web applications.
                     </p>
                     <p>
                         I specialize in developing modern Single Page Applications (SPAs) using <span className="text-white">React.js</span>, seamlessly integrated with robust RESTful APIs built with <span className="text-white">Node.js</span> and <span className="text-white">Express</span>.
