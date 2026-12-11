@@ -71,7 +71,7 @@ const ContactDes = () => {
                             </div>
                             <h3 className="text-xl font-bold text-white mb-4">Let's Build Together</h3>
                             <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                                I'm a third-year IT student building full-stack apps with the MERN stack, and I'm open to junior roles and internships.
+                                I build full-stack apps with the MERN stack, and I'm open to junior roles and internships.
                             </p>
                             <div className="flex items-center gap-3 text-[#14b8a6]">
                                 <FiMapPin />
