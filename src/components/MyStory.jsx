@@ -49,7 +49,7 @@ const UltraGlassCard = ({ icon, value, title }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="group relative w-full max-w-[320px] rounded-[1.5rem] border border-white/[0.05] bg-[#0d151a]/20 backdrop-blur-2xl p-7 transition-all duration-500 hover:border-[#14b8a644] hover:shadow-[0_0_50px_-15px_rgba(20,184,166,0.3)]"
+            className="group relative w-full rounded-[1.5rem] border border-white/[0.05] bg-[#0d151a]/20 backdrop-blur-2xl p-7 transition-all duration-500 hover:border-[#14b8a644] hover:shadow-[0_0_50px_-15px_rgba(20,184,166,0.3)]"
         >
             <div
                 className="pointer-events-none absolute -inset-px rounded-[1.5rem] transition-opacity duration-500"
