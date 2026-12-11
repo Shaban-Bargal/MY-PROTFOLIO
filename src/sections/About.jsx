@@ -4,7 +4,6 @@ import AboutCard from '../components/MyStory'
 import { BsBagCheck } from "react-icons/bs";
 import { FaCode } from "react-icons/fa6";
 import { LuCodepen } from "react-icons/lu";
-import { GiGraduateCap } from "react-icons/gi";
 import Skils from '../components/Skils';
 import SingleCardSkil from '../components/SingleCardSkil';
 import Line from '../components/Line';
@@ -21,7 +20,6 @@ const About = () => {
                 <AboutCard icon={<LuCodepen />} value={"+10"} title="Technologies" />
                 <AboutCard icon={<FaCode />} value={"+4"} title="Projects" />
                 <AboutCard icon={<BsBagCheck />} value={"+3"} title="Certificates" />
-                <AboutCard icon={<GiGraduateCap />} value={"IT"} title="Studying at" />
 
                 {/* الصف الثاني: كارد القصة يمتد لعمودين (نفس عرض كاردين فوقه) */}
                 <div className='lg:col-span-2 w-full'>
