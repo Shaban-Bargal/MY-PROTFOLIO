@@ -118,7 +118,7 @@ const Hero = () => {
                             >
                                 <div className="hidden md:block h-[2px] w-12 bg-[#20B2A6]"></div>
                                 <h2 className='text-2xl md:text-3xl font-light text-gray-300 tracking-wide'>
-                                    MERN Stack <span className='text-white font-bold'>Engineer</span>
+                                    Full Stack <span className='text-white font-bold'>Developer</span>
                                 </h2>
                             </motion.div>
 
