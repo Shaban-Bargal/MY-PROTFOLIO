@@ -1,17 +1,37 @@
-# React + Vite
+# Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site: who I am, what I build, the projects I have shipped, and how to reach me.
 
-Currently, two official plugins are available:
+Live: https://my-protfolio-sand-alpha.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Stack
 
-## React Compiler
+- React with Vite
+- Tailwind CSS
+- Framer Motion for the scroll and reveal animations
+- EmailJS for the contact form
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Sections
 
-## Expanding the ESLint configuration
+Hero, About with skills, Services, Projects (E-Commerce, Coders Gym, To-Do List), Contact.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# MY-PROTFOLIO
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+The build output in `dist/` is what Vercel serves.
+
+## Contact
+
+- Email: shabanpargal20@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shaban-bargal-10021b310
+- GitHub: https://github.com/Shaban-Bargal
