@@ -17,9 +17,11 @@ const About = () => {
             <div className='max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 mt-14 lg:grid-cols-4 gap-8 pb-12'>
                 
                 {/* الصف الأول: الكروت الـ 4 الصغيرة */}
-                <AboutCard icon={<LuCodepen />} value={"+10"} title="Technologies" />
-                <AboutCard icon={<FaCode />} value={"+4"} title="Projects" />
-                <AboutCard icon={<BsBagCheck />} value={"+3"} title="Certificates" />
+                <div className='sm:col-span-2 lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8'>
+                    <AboutCard icon={<LuCodepen />} value={"+10"} title="Technologies" />
+                    <AboutCard icon={<FaCode />} value={"+4"} title="Projects" />
+                    <AboutCard icon={<BsBagCheck />} value={"+3"} title="Certificates" />
+                </div>
 
                 {/* الصف الثاني: كارد القصة يمتد لعمودين (نفس عرض كاردين فوقه) */}
                 <div className='lg:col-span-2 w-full'>
