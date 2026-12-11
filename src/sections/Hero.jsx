@@ -183,8 +183,8 @@ const Hero = () => {
                 className='absolute bottom-8 left-1/2 -translate-x-1/2 z-30'
             >
                 <a
-                    href="#about"
-                    onClick={(e) => scrollToSection(e, 'about')}
+                    href="#About"
+                    onClick={(e) => scrollToSection(e, 'About')}
                     className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
                     <span className="text-gray-400 text-[10px] tracking-[0.3em] uppercase font-medium group-hover:text-[#20B2A6] transition-colors duration-300">
