@@ -1,8 +1,8 @@
 # Personal Portfolio
 
-My personal portfolio site: who I am, what I build, the projects I have shipped, and how to reach me.
+Live site: https://my-protfolio-sand-alpha.vercel.app
 
-Live: https://my-protfolio-sand-alpha.vercel.app
+My personal portfolio site: who I am, what I build, the projects I have shipped, and how to reach me.
 
 ## Stack
 
