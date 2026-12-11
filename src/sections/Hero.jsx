@@ -167,7 +167,7 @@ const Hero = () => {
                             <span className="text-gray-500 text-sm font-medium tracking-widest uppercase text-[10px]">Find me on</span>
                             <div className="flex items-center gap-4">
                                 <a href="https://github.com/Shaban-Bargal" target="_blank" rel="noreferrer" className="p-2.5 rounded-full border border-gray-800 text-gray-400 hover:text-[#20B2A6] hover:border-[#20B2A6]/30 transition-all"><Github className="w-5 h-5" /></a>
-                                <a href="https://www.linkedin.com/in/shaban-bargal-10021b310/" target="_blank" rel="noreferrer" className="p-2.5 rounded-full border border-gray-800 text-gray-400 hover:text-[#20B2A6] hover:border-[#20B2A6]/30 transition-all"><Linkedin className="w-5 h-5" /></a>
+                                <a href="https://www.linkedin.com/in/shaban-bargal" target="_blank" rel="noreferrer" className="p-2.5 rounded-full border border-gray-800 text-gray-400 hover:text-[#20B2A6] hover:border-[#20B2A6]/30 transition-all"><Linkedin className="w-5 h-5" /></a>
                             </div>
                         </motion.div>
                     </div>
